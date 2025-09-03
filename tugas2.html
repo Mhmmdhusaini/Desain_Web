@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tugas Tabel</title>
+  <style>
+    h3{
+      text-align: center;
+    }
+    p{
+      text-align: center;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #1E3A8A; 
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #1E3A8A; 
+      color: white;
+    }
+    /* kolom HARI */
+    td:first-child {
+      font-weight: bold;
+      text-align: center;
+      background-color: #E0F2FE; 
+    }
+    /* isi tabel */
+    td {
+      background-color: #ffffff;
+    }
+    /* footer */
+    tfoot td {
+      background-color: #E0F2FE;
+      color: black;
+      font-weight: bold;
+      text-align: center;
+    }
+    
+  </style>
+</head>
+<body>
+
+  <h3>Jadwal Kuliah</h3>
+  <p>Muhammad Husaini</p>
+  <p>Teknik Informatika - STT Terpadu Nurul Fikri</p>
+
+  <table>
+    <tr>
+      <th>HARI</th>
+      <th>JAM</th>
+      <th>MATA KULIAH</th>
+      <th>DOSEN</th>
+      <th>RUANG</th>
+    </tr>
+    <tr>
+      <td rowspan="2">SENIN</td>
+      <td>08.00 - 10.00</td>
+      <td>Kajian Islam</td>
+      <td>Ust. Anwar Nashidin, Lc.</td>
+      <td rowspan="1">Ruang Teori</td>
+    </tr>
+    <tr>
+      <td>10.00 - 12.00</td>
+      <td>Aplikasi Perkantoran</td>
+      <td>Drs. MGS Hendri, M.M</td>
+      <td rowspan="5">Ruang I </td>
+    </tr>
+    <tr>
+      <td rowspan="2">SELASA</td>
+      <td>08.00 - 10.00</td>
+      <td>Linux Fundamental</td>
+      <td>Henry Saptono, S.Si,M.Kom</td>
+    </tr>
+    <tr>
+      <td>10.00 - 12.00</td>
+      <td>Html, Css & Javascript</td>
+      <td>Sirojul Munir, S.Si, M.Kom</td>
+    </tr>
+    <tr>
+      <td rowspan="2">RABU</td>
+      <td>08.00 - 10.00</td>
+      <td>Basis Data</td>
+      <td>Sirojul Munir, S.Si, M.Kom</td>
+      
+    </tr>
+    <tr>
+      <td>10.00 - 12.00</td>
+      <td>Algoritma dan Pemograman</td>
+      <td>Sirojul Munir, S.Si, M.Kom</td>
+    </tr>
+    <tr>
+      <td rowspan="2">KAMIS</td>
+      <td>08.00 - 10.00</td>
+      <td>Kewirausahaan & Pengembangan Diri</td>
+      <td>Khoirul Umam, S.Pd</td>
+      <td rowspan="2">Ruang Teori</td>
+    </tr>
+    <tr>
+      <td>10.00 - 12.00</td>
+      <td>Bahasa Inggris</td>
+      <td>Drs. Mahfudz</td>
+    </tr>
+    <tfoot>
+      <tr>
+        <td colspan="5">JADWAL DAPAT BERUBAH SEWAKTU-WAKTU</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
