@@ -1,0 +1,51 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.container {
+  width: 90%;
+  margin: 20px auto;
+}
+
+/* Bagian header, nav, footer */
+header, nav, footer {
+  background: #cce5cc;
+  border: 1px solid #333;
+  padding: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Bagian content */
+.content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Bagian kiri, tengah, kanan */
+aside {
+  flex: 1;
+  background: #f0f0f0;
+  border: 1px solid #333;
+  padding: 20px;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+main {
+  flex: 2;
+  background: #e6ffe6;
+  border: 1px solid #333;
+  padding: 20px;
+  font-weight: bold;
+}
